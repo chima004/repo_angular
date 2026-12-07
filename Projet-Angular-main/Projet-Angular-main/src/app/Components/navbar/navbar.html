@@ -1,0 +1,7 @@
+<nav class="navbar">
+  @for (elt of links();
+  track elt.name){
+    <a [routerLink]="elt.path">{{elt.name}}</a>
+  }
+  <span aria-live="polite">Réservations : {{ bookingService.bookingCount() }}</span>
+</nav>

@@ -1,0 +1,46 @@
+.error-page {
+  display: grid;
+  min-height: 60vh;
+  place-items: center;
+  padding: 24px;
+}
+
+.error-card {
+  width: min(100%, 520px);
+  box-sizing: border-box;
+  padding: 36px;
+  border-left: 5px solid #2f6fb4;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+  color: #334155;
+  text-align: center;
+}
+
+.error-code {
+  margin: 0;
+  color: #2f6fb4;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 8px 0;
+  color: #173b67;
+}
+
+a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #173b67;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+a:focus-visible {
+  outline: 3px solid #0f766e;
+  outline-offset: 3px;
+}
